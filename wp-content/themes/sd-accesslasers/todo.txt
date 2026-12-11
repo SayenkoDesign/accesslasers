@@ -1,0 +1,4 @@
+<FilesMatch "\.(step|stp)$">
+ForceType application/octet-stream
+Header set Content-Disposition attachment
+</FilesMatch>

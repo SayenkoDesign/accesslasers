@@ -109,7 +109,7 @@
                     }
                         
                               
-                    printf( '<div class="copyright hide-for-large"><p>%s %s Access Laser. %s %s <span><a href="%s">Seattle Web Design</a> by <a href="%s">Sayenko Design</a></span></p></div>', 
+                    printf( '<div class="copyright hide-for-large"><p>%s %s Access Laser. %s %s <span><a href="%s">Seattle web design</a> by <a href="%s">Sayenko Design</a></span></p></div>', 
                                               date( 'Y' ), 
                                               __( 'Copyright' ), 
                                               $menu, 
@@ -134,7 +134,7 @@
           
             <div class="cell large-4 xxlarge-5 xxxlarge-5">
                 <?php
-                    printf( '<div class="copyright show-for-large"><p>%s %s Access Laser. %s %s <span><a href="%s">Seattle Web Design</a> by <a href="%s">Sayenko Design</a></span></p></div>', 
+                    printf( '<div class="copyright show-for-large"><p>%s %s Access Laser. %s %s <span><a href="%s">Seattle web design</a> by <a href="https://www.sayenkodesign.com/industries/b2b-web-design/">B2B Website Design</a></span></p></div>', 
                               date( 'Y' ), 
                               __( 'Copyright' ), 
                               $menu, 
@@ -165,5 +165,8 @@
 
 wp_footer();
 ?>
+
+<script> (function(){ var s = document.createElement('script'); var h = document.querySelector('head') || document.body; s.src = 'https://acsbapp.com/apps/app/dist/js/app.js'; s.async = true; s.onload = function(){ acsbJS.init({ statementLink : '', footerHtml : '', hideMobile : false, hideTrigger : false, disableBgProcess : false, language : 'en', position : 'left', leadColor : '#146FF8', triggerColor : '#146FF8', triggerRadius : '50%', triggerPositionX : 'left', triggerPositionY : 'bottom', triggerIcon : 'people', triggerSize : 'bottom', triggerOffsetX : 20, triggerOffsetY : 20, mobile : { triggerSize : 'small', triggerPositionX : 'left', triggerPositionY : 'bottom', triggerOffsetX : 20, triggerOffsetY : 20, triggerRadius : '20' } }); }; h.appendChild(s); })();</script>
+
 </body>
 </html>
